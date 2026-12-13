@@ -95,3 +95,9 @@ process.stdout.write(
     `token radar: wrote board.json, data.js, dashboard/ (${dash.length} files), ` +
     `screenshots/ (${shots.length} images), dossier.json to ${out}\n`,
 );
+
+// Revision note (2026-12-13): the board ranks every watchlist protocol plus
+// the strongest early candidates, so a reader can compare a known name
+// against the field without opening the dashboard first. The dossier keeps
+// the per-protocol evidence trail behind each rank.
+export const RADAR_REVISION = "2026-12-13-watchlist-plus-early";
